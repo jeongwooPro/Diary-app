@@ -1,0 +1,100 @@
+.wrapper {
+  padding: 20px 24px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.topBar {
+  margin-bottom: 8px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 6px 0;
+  font-family: inherit;
+  transition: color 0.15s;
+}
+
+.backBtn:hover {
+  color: var(--accent);
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 24px;
+}
+
+.loadingBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.errorBox {
+  padding: 16px 20px;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 12px;
+  font-size: 0.95rem;
+  color: var(--color-danger);
+}
+
+.resultBox {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 28px;
+}
+
+.section {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 20px 0 10px;
+}
+
+.section:first-child {
+  margin-top: 0;
+}
+
+.listItem {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  margin: 4px 0;
+  padding-left: 4px;
+}
+
+.para {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.spacer {
+  height: 8px;
+}
